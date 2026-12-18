@@ -1,0 +1,12 @@
+# Abyssal Pact project rules
+- Engine: Godot 4.7.2; language: GDScript.
+- Treat established project canon as authoritative; label new ideas as proposals.
+- Build a tested vertical slice before scaling to four continents and 48 regions.
+- Inspect existing files before editing; preserve user work.
+- Work in small, reviewable changes and use version control.
+- Do not claim code, features, tests, or builds are complete without evidence.
+- Require approval for destructive operations, major architecture changes, publishing, and irreversible actions.
+- Avoid simultaneous edits to the same files; assign ownership and coordinate merges.
+- No runtime dependency on Blender .blend files; export suitable runtime assets.
+- Design private co-op for up to eight players; validate host migration feasibility rather than assuming it.
+- Every task needs acceptance criteria and a test/verification report.
